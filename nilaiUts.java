@@ -54,13 +54,18 @@ public class nilaiUts {
             }
 
             if (nilai[i] >= 80 && nilai[i] >= 100){
-                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + nilai);
+                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + grade[i]);
             } else if (nilai[i] >= 75 && nilai[i] >= 70){
-                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + nilai);
+                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + grade[i]);
             } else if (nilai[i] >= 74 && nilai[i] >= 65){
-                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + nilai);
+                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + grade[i]);
             } else if (nilai[i] >= 64 && nilai[i] >= 60){
-                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + nilai);
+                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + grade[i]);
+            } else if (nilai[i] < 60){
+                System.out.println("Berdasarkan nilai anda maka anda masuk di grade - " + grade[i]);
+                System.out.println("keterangan =  " + "GAGAL");
+            } else {
+                System.out.println("Tidak Valid");
             }
 
 
